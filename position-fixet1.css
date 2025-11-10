@@ -1,0 +1,39 @@
+body{
+  margin: 0;
+  padding: 0;
+  height: 1900px;
+}
+
+.birinchi_div{
+  background-color: blue;
+}
+
+.ikkinchi_div {
+  position: fixed;
+  top: 0;
+  right: 0;
+  background-color: red;
+  width: 300px;
+  height: 200px;
+}
+
+.top_va_right{
+  color: white;
+  font-size: 26px;
+}
+
+.uchinchi_div{
+  background-color: green;
+
+}
+
+.tushuntirish{
+  background-color: rgb(110, 130, 61);
+  color: white;
+  font-size: 22px;
+  padding: 10px;
+  text-align: center;
+  margin-top: 50px;
+  margin-left: 120px;
+  margin-right: 120px;
+}
